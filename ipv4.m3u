@@ -1,12 +1,35 @@
 #EXTM3U
 
 
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-FTV.png",民視
+rtmp://f13h.mine.nu/sat/tv051
 #EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-TTV.png",台視
 rtmp://f13h.mine.nu/sat/tv071
 #EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-CTV.png",中視
 rtmp://f13h.mine.nu/sat/tv091
 #EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-CTS.png",華視
 rtmp://f13h.mine.nu/sat/tv111
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-EBC.png",東森超視
+rtmp://f13h.mine.nu/sat/tv331
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-USTV.png",非凡新聞
+rtmp://f13h.mine.nu/sat/tv581
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來育樂
+rtmp://f13h.mine.nu/sat/tv701
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來體育
+rtmp://f13h.mine.nu/sat/tv721
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="",DAZN 1
+rtmp://f13h.mine.nu/sat/tv731
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170246492915_96.png",DAZN 2
+rtmp://f13h.mine.nu/sat/tv741
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="",momoTV
+rtmp://f13h.mine.nu/sat/tv761
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來日本
+rtmp://f13h.mine.nu/sat/tv771
+#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-SET.png",三立戲劇
+http://61.221.215.25:8800/hls/41/index.m3u8
+
+
+
 
 
 #EXTINF:-1 group-title="🇨🇳 中國 | 衛視 4K UHD" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/China-Satellite-BeiJing.png",北京衛視
