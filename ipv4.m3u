@@ -1,48 +1,51 @@
 #EXTM3U
-#EXTINF:-1 group-title="4🇰 🇨🇳 中國 | 衛視" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/China-Satellite-HuNan.png",湖南衛視
+#EXTINF:-1 group-title="4кᵁᴴᴰ 🇨🇳 中國 | 衛視" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/China-Satellite-HuNan.png",湖南衛視
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="4🇰 🇨🇳 中國 | 衛視" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/China-Satellite-HuNan.png",湖南衛視
+#EXTINF:-1 group-title="４Ｋᵁᴴᴰ 🇨🇳 中國 | 衛視" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/China-Satellite-HuNan.png",湖南衛視
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 
 
-#EXTINF:-1 group-title="4🇰 🇭🇰 香港" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
+#EXTINF:-1 group-title="４Ｋᵁᴴᴰ 🇭🇰 香港" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
 http://php.jdshipin.com/PLTV/iptv.php?id=fct4
-#EXTINF:-1 group-title="4🇰 🇭🇰 香港" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
+#EXTINF:-1 group-title="³⁴ᴷᵁᴴᴰ 🇭🇰 香港" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
 http://php.jdshipin.com/TVOD/iptv.php?id=fct4
-#EXTINF:-1 group-title="4🇰 🇭🇰 香港" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
+#EXTINF:-1 group-title="4🇰ᵁᴴᴰ 🇭🇰 香港" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4
+#EXTINF:-1 group-title="𝟒𝒌ᵁᴴᴰ 🇭🇰 香港" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
+http://rihou.cc:555/tv/[Pd]无线翡4K
+#EXTINF:-1 group-title="4🇰ᵁᴴᴰ 🇭🇰 香港к🇰Ｋ𝟑³ᴷ" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",香港 TVB 翡翠台
+http://rihou.cc:555/tv/[PL]无线翡4k
 
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-FTV.png",民視
+
+
+#EXTINF:-1 group-title="2🇰 ᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-FTV.png",民視
 rtmp://f13h.mine.nu/sat/tv051
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-TTV.png",台視
+#EXTINF:-1 group-title="3🇰ᶠᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-TTV.png",台視
 rtmp://f13h.mine.nu/sat/tv071
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-CTV.png",中視
+#EXTINF:-1 group-title="4🇰ᵁᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-CTV.png",中視
 rtmp://f13h.mine.nu/sat/tv091
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-CTS.png",華視
+#EXTINF:-1 group-title="2K ᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-CTS.png",華視
 rtmp://f13h.mine.nu/sat/tv111
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-EBC.png",東森超視
+#EXTINF:-1 group-title="3Kᶠᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-EBC.png",東森超視
 rtmp://f13h.mine.nu/sat/tv331
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-USTV.png",非凡新聞
+#EXTINF:-1 group-title="4Kᵁᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-USTV.png",非凡新聞
 rtmp://f13h.mine.nu/sat/tv581
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來育樂
+#EXTINF:-1 group-title="𝟐𝐊 ᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來育樂
 rtmp://f13h.mine.nu/sat/tv701
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來體育
+#EXTINF:-1 group-title="𝟑𝐊ᶠᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來體育
 rtmp://f13h.mine.nu/sat/tv721
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="",DAZN 1
+#EXTINF:-1 group-title="𝟒𝐊ᵁᴴᴰ 🇹🇼 台灣" tvg-logo="",DAZN 1
 rtmp://f13h.mine.nu/sat/tv731
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170246492915_96.png",DAZN 2
+#EXTINF:-1 group-title="𝟐𝒌 ᴴᴰ 🇹🇼 台灣" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170246492915_96.png",DAZN 2
 rtmp://f13h.mine.nu/sat/tv741
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="",momoTV
+#EXTINF:-1 group-title="𝟑𝒌ᶠᴴᴰ 🇹🇼 台灣" tvg-logo="",momoTV
 rtmp://f13h.mine.nu/sat/tv761
-#EXTINF:-1 group-title="🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來日本
+#EXTINF:-1 group-title="𝟒𝒌ᵁᴴᴰ 🇹🇼 台灣" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Taiwan-VideoLand.png",緯來日本
 rtmp://f13h.mine.nu/sat/tv771
 
 #EXTINF:-1 group-title="--" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/WaSu.png",華數
 http://183.237.95.108:9901/tsfile/live/1010_1.m3u8
-#EXTINF:-1 group-title="4K" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",TVB 翡翠台
-http://rihou.cc:555/tv/[Pd]无线翡4K
-#EXTINF:-1 group-title="4K" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/TVB-Jade.png",TVB 翡翠台
-http://rihou.cc:555/tv/[PL]无线翡4k
+
 
 
 
@@ -535,6 +538,8 @@ https://unifi-live05.secureswiftcontent.com/UnifiHD/live27-720H.m3u8
 #華人
 ######################################
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AEC.png",astro AEC
+https://cdn.qd.je/163189/aec
+#EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AEC.png",astro AEC
 https://cdn3.indevs.in/stream/live/aec/
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AEC.png",astro AEC
 http://php.jdshipin.com/smt.php?id=AEC
@@ -547,7 +552,6 @@ http://php.jdshipin.com:8880/smt.php?id=AEC&.m3u8
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AEC.png",astro AEC
 http://rihou.cc:555/tv/[SX]AstroAec
 
-
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-QJ.png",astro QJ
 http://rihou.cc:555/tv/[SX]Astro_QJ
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-QJ.png",astro QJ
@@ -557,6 +561,8 @@ http://php.jdshipin.com:8880/smt.php?id=Quanjia
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-QJ.png",astro QJ
 http://php.jdshipin.com:8880/smt.php?id=Quanjia&.m3u8
 
+#EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AOD.png",astro AOD
+https://cdn.qd.je/163189/aod
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AOD.png",astro AOD
 https://cdn3.indevs.in/stream/live/aod/
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AOD.png",astro AOD
@@ -584,6 +590,10 @@ http://rihou.cc:555/tv/[PL]Astroaod
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-AOD.png",astro AOD
 http://rihou.cc:555/tv/[SX]Astroaod
 
+#EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-HuaHee.png",astro 歡喜台
+https://cdn.qd.je/163189/hxt
+#EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-HuaHee.png",astro 歡喜台
+https://cdn.qd.je/163189.php?id=hxt
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-HuaHee.png",astro 歡喜台
 https://cdn3.indevs.in/stream/live/hxt/
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-HuaHee.png",astro 歡喜台
@@ -680,16 +690,13 @@ http://rihou.cc:555/tv/[SX]天映经典
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-Rania.png",astro Rania
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-Aura.png",astro Aura
 
-
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-Awani.png",astro Awani
 http://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index_3.m3u8
-
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-Awani.png",astro Awani
 http://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
 
+
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-TutorTV.png",astro Tutor TV
-
-
 #EXTINF:-1 group-title="🇲🇾 馬來西亞 astro" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Malaysia-astro-Ceria.png",astro Ceria
 
 
@@ -2499,44 +2506,38 @@ https://tw1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 
 #【亞洲-東亞】 🇰🇷 South Korea 韓國
 ########################################################################
-
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
-
-
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/index.m3u8
-
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/index.m3u8
-
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/index.m3u8
-
 
 
 #EXTINF:-1 group-title="🇰🇷 韓國" tvg-logo="https://i.imgur.com/01UmXRe.png",BBS 불교방송
@@ -2876,15 +2877,13 @@ http://mn-nl.mncdn.com/khalij/khalij/chunklist.m3u8
 
 #【亞洲-西亞】 🇸🇾 Syria 敘利亞
 ########################################################################
-
-#EXTINF:-1 group-title="🇸🇾 敘利亞" tvg-id="Syria",Syria
+#EXTINF:-1 group-title="🇸🇾 敘利亞" tvg-name="--" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Syria-SyriaTV.png",Syria
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist.m3u8
 
 
 
 #【亞洲-西亞】 🇹🇷 Türkiye 土耳其
 ########################################################################
-
 #EXTINF:-1 group-title="🇹🇷 土耳其" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Turkiye-360.png",tv360
 https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
 
@@ -2893,7 +2892,6 @@ https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
 
 #EXTINF:-1 group-title="🇹🇷 土耳其" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Turkiye-360.png",tv360
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
 
 #EXTINF:-1 group-title="🇹🇷 土耳其" tvg-logo="https://raw.githubusercontent.com/lennon0406/IPTV-icon/refs/heads/main/Turkiye-TV4.png",tv4
 https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
@@ -3426,7 +3424,7 @@ https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="🇺🇸 美國" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/512px-HGTV_US_Logo_2015.svg.png",HGTV
 
-#EXTINF:-1 group-title="🇺🇸 美國" tvg-id="NEWSMAX2",NEWSMAX2 ★
+#EXTINF:-1 group-title="🇺🇸 美國" tvg-id="NEWSMAX2",NEWSMAX2
 https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 
 #EXTINF:-1 group-title="🇺🇸 美國" tvg-id="CMC",CMC
