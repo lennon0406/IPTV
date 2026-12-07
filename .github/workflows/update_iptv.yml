@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u
+          git add ipv4.m3u
           if ! git diff --staged --quiet; then
             git commit -m "chore: update stream URLs from upstream"
             git push
